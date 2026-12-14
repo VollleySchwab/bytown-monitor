@@ -1,0 +1,7 @@
+Q1: max_check_attempts 1 is good for a lab use due to the controled environment aspect, there is no real traffic or service being lost
+so it good for highlighting fast resulting error while in the real world workplace flagging every error leads to noise and work fatigue
+and more critical errors get drowned out by the noise of every small error.
+
+Q2:The stopped target web-server container was the single broken component. Both monitoring checks depended on it, showing that one
+underlying failure can trigger multiple related alerts.
+EOF
